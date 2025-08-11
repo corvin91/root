@@ -1,0 +1,95 @@
+.kurier{
+    display: flex;
+    align-items: center;
+    padding-top: 142px;
+}
+.kurier-ong{
+    font-family: "Rubik", sans-serif;
+}
+.kurier-ong-h2{
+font-family: "Rubik", sans-serif;
+font-weight: 300;
+font-size: 25px;
+letter-spacing: 0%;
+text-transform: capitalize;
+}
+.stay{
+    color: var(--olovrang);
+}
+.kurier-ong-p{
+    padding: 95px 0px 141px 0px;
+}
+.kurier-ong-btn{
+    background-color: var(--olovrang);
+    color: var(--oq);
+    border: none;
+    border-radius: 26px 26px 0px 26px;
+    width: 176px;
+    height: 56px;
+}
+.kurier-ong-btn-a{
+    color: var(--oq);
+}
+.restaurant{
+    color: var(--olovrang);
+    font-family: "Rubik", sans-serif;
+}
+.divlar-h1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 50px;
+}
+.divlar{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+}
+.sozlar{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.time{
+    width: 15px;
+}
+.divlar-rasm{
+ display: flex;
+ flex-direction: column;
+ gap: 15px;   
+}
+.qeyshiq-tugma{
+    width: 100px;
+    height: 30px;
+    border-radius: 15px 15px 0px 15px;
+    border: none;
+    background-color: var(--olovrang);
+    color: var(--oq);
+}
+.qeyshiq-tugma-a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--oq);
+}
+.ohiri{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 162px;
+    font-family: "Rubik", sans-serif;
+    padding-bottom: 110px;
+}
+.ohiri-chap-a{
+    color: var(--olovrang);
+    font-family: "Rubik", sans-serif;
+}
+.ohiri-chap-h1{
+    font-family: "Rubik", sans-serif;
+}
+.ohiri-chap-p{
+    font-family: "Rubik", sans-serif;
+    padding-top: 30px;
+}
+    

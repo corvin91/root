@@ -1,0 +1,39 @@
+.trafalag{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--olovrang);
+    color: var(--oq);
+    flex-direction: column;
+    width: 1170;
+    height: 312;
+    border-radius: 20px;
+    padding: 90px;
+}
+footer{
+    padding-bottom: 170px;
+}
+.input-btn{
+    width: 838.5px;
+    height: 78px;
+    border-radius: 50px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    border: none;
+}
+.input-btnn{
+    border: none;
+    border-radius: 50px;
+    gap: 500px;
+    width: 800px;
+    height: 70px;
+}
+.input-btnnn{
+    display: flex;
+    
+    
+}
+.h1-tr{
+    margin-bottom: 100px;
+}

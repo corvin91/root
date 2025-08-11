@@ -1,0 +1,70 @@
+.header-link{
+    display: flex;
+    justify-content: end;
+}
+.hader-list{
+    padding-top: 55px;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    color: var(--qoravoy);
+    transition: 300ms all ease;
+    & :hover{
+    color: var(--olovrang);
+    transition: 300ms all ease;
+    }
+}
+
+.hader-btn{
+    width: 120px;
+    height: 50px;
+    background-color: var(--olovrang);
+    border: none;
+    color: white;
+    transition: 300ms all ease;
+    & :hover{
+        color: var(--oq);
+        transition: 300ms all ease;
+    }
+}
+.header-btn-a{
+    color: var(--oq);
+}
+.img-efood{
+    margin-top: 10px;
+}
+.EFood{
+    margin-right: 900px;
+}
+.yetkazish{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.food{
+    color: var(--olovrang);
+    font-family: "Rubik", sans-serif;
+}
+.yetkazish-chap-text-h1{
+font-family: "Rubik", sans-serif;
+font-size: 25px;
+text-transform: capitalize;
+
+    
+
+}
+.yetkazish-chap-text{
+    font-family: "Rubik", sans-serif;
+}
+.yetkazish-chap-text-p{
+    padding: 13px 0px 20px;
+}
+.yetkazish-chap-text-bt{
+    background-color: var(--olovrang);
+    color: var(--oq);
+    border: none;
+    border-radius: 5px;
+    width: 163px;
+    height: 51px;
+
+}
